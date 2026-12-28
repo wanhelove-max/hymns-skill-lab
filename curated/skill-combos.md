@@ -1,6 +1,6 @@
 # Curated Skill And Tool Combos
 
-Generated: 2026-05-09T20:05:38.221Z
+Generated: 2026-12-28T18:22:23.166Z
 
 These combos are candidates for future dependency manifests. Verify availability and licensing before adding them to a skill.
 

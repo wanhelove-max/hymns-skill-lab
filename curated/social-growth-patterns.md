@@ -1,6 +1,6 @@
 # Curated Social Growth Patterns
 
-Generated: 2026-05-09T20:05:38.218Z
+Generated: 2026-12-28T18:22:23.165Z
 
 These patterns are synthesized from accepted learning packs. Treat low-confidence items as hypotheses.
 
